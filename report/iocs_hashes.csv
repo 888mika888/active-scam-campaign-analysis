@@ -1,0 +1,6 @@
+file,sha256,note
+"app.js (v3.14 kit, obfuscated)",05df2f9a4d0549a9c4ce88bbfeaa6aa3b15447770627b66dd77e88bd28d97a8d,malicious kit logic
+xmas.js (loader from fake CDN),e6970dcdfbba44af84704e89f641d3e0c4e5f6b37a26245d049612d1d21fe980,Vue loading spinner
+tools.v2.js (BeeTools telemetry),11158d94df134c527f90a16ab26182d8ba103417241e14df555e9293243f641e,beacons to app.clickpoint.top/hm.gif
+"lure OG image (Migros, webp)",b3fb9b68b5277cf1699045dbc2f5ead6d0c31f60fa5ae4bde516bc49dab78428,"AI-generated lure, stored on GCS 2026-11-23"
+sweetalert2.all.min.js,7506c8f4d85e4707ab46f9858f0c6e65e3316b9d2f122dcf485b9dbf39d5a7ac,"genuine npm build, byte-identical to unpkg (benign)"

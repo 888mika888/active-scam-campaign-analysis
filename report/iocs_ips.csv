@@ -1,0 +1,15 @@
+ip,host,owner,asn,note
+104.21.12.191,traderjoesloot.com,"Cloudflare, Inc.",AS13335,"CLOUDFLARENET (proxy, not origin)"
+172.67.132.94,traderjoesloot.com,"Cloudflare, Inc.",AS13335,CLOUDFLARENET (proxy)
+104.21.17.61,cdn.jsdelivr.me / jsdelivr.me,"Cloudflare, Inc.",AS13335,CLOUDFLARENET (proxy)
+172.67.222.251,jsdelivr.me,"Cloudflare, Inc.",AS13335,CLOUDFLARENET (proxy)
+104.21.35.108,app.clickpoint.top,"Cloudflare, Inc.",AS13335,CLOUDFLARENET (proxy)
+172.67.218.32,app.clickpoint.top,"Cloudflare, Inc.",AS13335,CLOUDFLARENET (proxy)
+104.21.88.25,img.tanmi.net,"Cloudflare, Inc.",AS13335,CLOUDFLARENET (proxy)
+172.67.150.74,img.tanmi.net,"Cloudflare, Inc.",AS13335,CLOUDFLARENET (proxy)
+188.114.97.12,cdnwix.com,"Cloudflare, Inc.",AS13335,CLOUDFLARENET-EU (proxy)
+188.114.96.12,cdnwix.com,"Cloudflare, Inc.",AS13335,CLOUDFLARENET-EU (proxy)
+198.143.165.222,go.mollyclick.com (TLS probe),Internap Holding LLC (SingleHop),,"Direct origin, no CDN"
+216.104.36.156,v2.verifyoyo.com (TLS probe),Internap Holding LLC (SingleHop),,"Direct origin, no CDN; same /24 (216.104.36.0/24) as 216.104.36.158"
+216.104.36.158,verifyoyo/mollyclick cluster,Internap Holding LLC (SingleHop),,Direct origin block 216.104.32.0/20
+67.212.173.78,verifyoyo/mollyclick cluster,Internap Holding LLC (SingleHop),,Direct origin block 67.212.160.0/19

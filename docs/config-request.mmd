@@ -1,0 +1,8 @@
+sequenceDiagram
+    participant V as Victim browser
+    participant L as Landing host
+    V->>L: GET landing page (740 byte loader)
+    V->>L: GET app.js (obfuscated)
+    V->>L: GET /v1/api/?appid=RAND&functionId=RAND<br/>(signed user-signature header)
+    L-->>V: encrypted campaign config
+    Note over V: decrypt with hard-coded key<br/>render survey, winners, share links, ad links

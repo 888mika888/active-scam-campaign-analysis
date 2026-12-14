@@ -1,0 +1,7 @@
+# Live scam kit, raw captures and decoded kit code stay out of git.
+raw/
+analysis/
+recon/
+*.zip
+__pycache__/
+out/

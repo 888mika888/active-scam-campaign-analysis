@@ -1,0 +1,17 @@
+host,role,registrar,created_utc,fronting,notes
+traderjoesloot.com,Landing page host (Migros 'Christmas gift' lure),West263 International Limited,2026-08-20,Cloudflare,"Also served Kmart AU, EDEKA, Cacau Show lures per urlscan"
+cdn.jsdelivr.me,"Fake CDN, typosquat of jsDelivr (serves xmas.js)","(jsdelivr.me, no RDAP for .me)",unknown,Cloudflare,apex jsdelivr.me holds wildcard certs since 2024-12-17
+jsdelivr.me,Typosquat apex of jsdelivr.net,(no RDAP service for .me),unknown,Cloudflare,
+app.clickpoint.top,Telemetry collector (BeeTools beacon /hm.gif),West263 International Limited,2026-07-04,Cloudflare,Gridinsoft snippet rates app.clickpoint.top 1/100
+clickpoint.top,Telemetry apex,West263 International Limited,2026-07-04,Cloudflare,
+img.tanmi.net,Tracking pixel host,MAFF Inc.,2022-02-03,Cloudflare,"Re-registered/aged domain, registrant contact exposed in registrar data"
+cdnwix.com,Image/asset host (fronts Google Cloud Storage),Porkbun LLC,2025-12-09,Cloudflare,x-goog headers on responses; impersonates a 'CDN platform'
+cdnbaby.com,Secondary image host (prize images),"Cloudflare, Inc.",2025-12-09,Cloudflare,
+kbpdi.com,Share/jump domain (victim forwards these links),West263 International Limited,2026-09-30,Cloudflare,31 rotating share URLs in config
+cashappcashback.com,Share/jump domain,West263 International Limited,2026-08-02,Cloudflare,31 rotating share URLs in config
+v2.verifyoyo.com,Phone-verification / paid-offer host (ad-network landing),"verifyoyo.com: Cloudflare, Inc.",2025-12-06,"nginx (Internap/SingleHop, no CDN)",Flagged by antivirus as an HTML redirector
+app.yxclick.com,Ad-click tracker (German/mobile variant),"yxclick.com: Cloudflare, Inc.",2026-06-23,Cloudflare,"utm_campaign=target_CH_default, 5=yx925"
+app.moxclick.com,Ad-click tracker (English/desktop variant),moxclick.com: West263 International Limited,2026-08-19,Cloudflare,"utm_campaign=target_CH_default, 5=mox925"
+watchadclaim.com,'Claim gift' ad-view gate (mygift),West263 International Limited,2026-07-21,Cloudflare,Forces 15 ad views; ~50 language packs
+finish.watchadclaim.com,Final redirect after 15 ad views,(watchadclaim.com),2026-07-21,Cloudflare,
+go.mollyclick.com,Ad tracker used by watchadclaim.com (Step4),"mollyclick.com: Cloudflare, Inc.",2026-03-06,"nginx (Internap/SingleHop, no CDN)",
